@@ -12,7 +12,7 @@ information: |
     FC Antiku tries to showcase the possibilities of variable type. It is highly effective when it is used in dynamic websites and motion graphics.
 
 designer: Ilya Koers
-date: 2027-02-01
+date: 2026-10-01
 
 #specimen: FC-Bol_Type-Specimen-V1.0.pdf
 
@@ -93,11 +93,11 @@ showcases:
 
 testers:
     - text: |
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
         
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
 
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
       fontStyle: FC Antiku Pixel
       fontSize: 40
       fontVariations:
@@ -124,11 +124,11 @@ testers:
             #Range 0-0-250
 
     - text: |
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
 
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
 
-        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile─is always his stepping stone.
+        Victor Verhelst (°1997, Brugge) graduated as a Master in Graphic Design at LUCA School of Arts in Ghent and was co-founder of the collective Les Monseigneurs, which he left in June 2020. As a designer, illustrator and typographer, he’s obsessed with colours and their healing powers. His graphic oeuvre is full of warped 2D and 3D images that plane into figurative combinations. Printed matter—from digital to 3D, from risography to textile ─ is always his stepping stone.
       fontStyle: FC Antiku Pixel
       fontSize: 20
       fontVariations:

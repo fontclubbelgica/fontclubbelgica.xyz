@@ -2,17 +2,17 @@
 layout: font
 title: FC Oblate
 
-draft: true
+draft: false
 
 seo_description: |
-    FC Bol is a display typeface that is perfect for animations and other experimental usage. Its elements can be allowed to dance at will.
+    FC Oblate is a versitale sans serif with tons of personality in all weights and widths, perfect for branding given it's multilingual range with Latin, Cyrillic, Greek and Vietnamese scripts.
 seo_image: FCB_SEO_Oblate.jpg
 
 information: |
     What started as a sans serif companion to FC Nib has turned into a highly multifunctional sans serif that just like it's companion is both highly usable and expressive.
 
 designer: Dries Wiewauters
-date: 2027-01-01
+date: 2026-11-27
 
 specimen: 25-04_FC-Oblate_Type-Specimen.pdf
 
@@ -24,9 +24,9 @@ technicalSupport:
     greek: true
     vietnamese: true
 
-    weights: 6
+    weights: ⇄
 
-    widths: 5
+    widths: ⇄
 
     italics: true
 
@@ -133,7 +133,6 @@ styles:
            - 540 X Expanded Bold: { wdth: 500, wght: 257 }
            - 550 X Expanded Extra Bold: { wdth: 500, wght: 358 }
            - 560 X Expanded Black: { wdth: 500, wght: 500 }
-
    - FC Oblate Italic:
         glyphCount: 1302
         paypro: FC_Oblate_111_X_Condensed_Light_Italic
@@ -315,8 +314,10 @@ testers:
 
         Overall, the octahedron is an elegant geometric shape with deep mathematical, scientific, and practical applications, making it a fascinating subject in various fields.
       fontStyle: FC Oblate
-      instance: 110 X Condensed Light
       fontSize: 30
+      fontVariations:
+            - wght: 0
+            - wdth: 500
 
     - text: |
         Antiprisms são uma classe de sólidos geométricos que pertencem à família dos poliedros convexos. Eles são semelhantes aos prismas, mas diferem na maneira como suas bases são conectadas. Enquanto um prisma tem faces laterais retangulares, um antiprisma possui faces laterais triangulares, formando uma estrutura mais torcida e simétrica.

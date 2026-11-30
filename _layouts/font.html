@@ -186,10 +186,20 @@ const font_instances_by_style = {
                     {% for fontVariation in fontVariationItem %}
                         {% assign tag = fontVariation[0] %}
                         {% assign fontVariationsDefaultValue = fontVariation[1].defaultValue %}
-                        
+
+                        {% if tester.fontVariations %}
+                            {% for testerVariationItem in tester.fontVariations %}
+                                {% for testerVariation in testerVariationItem %}
+                                    {% if testerVariation[0] == tag %}
+                                        {% assign fontVariationsDefaultValue = testerVariation[1] %}
+                                    {% endif %}
+                                {% endfor %}
+                            {% endfor %}
+                        {% endif %}
+
                         {% if selectedInstanceValues %}
                             {% assign instanceValue = selectedInstanceValues[tag] %}
-                        
+
                             {% if instanceValue != nil %}
                                 {% assign fontVariationsDefaultValue = instanceValue %}
                             {% endif %}
