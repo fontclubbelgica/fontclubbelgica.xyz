@@ -617,6 +617,7 @@ section.showcase {
     font-size: 6vw;
     padding-left: var(--padding);
     padding-right: var(--padding);
+    white-space: nowrap;
     @media(max-width: 600px) {
       font-size: 10vw;
       padding-top: 50px;
