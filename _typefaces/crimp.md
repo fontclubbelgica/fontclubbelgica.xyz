@@ -2624,102 +2624,102 @@ styles:
 openTypeFeatures:
    - case:
        name: Case-Sensitive Forms
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "¿Que? (3)[7]{1} «OUI»"
    - dlig:
        name: Discretionary Ligatures
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "Maŷonnāise Ãjűin"
    - ss01:
        name: Capital A (rounded)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "PORANGAHAU ÆSTA"
    - ss02:
        name: Capital I (wide)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "MÍNÎMALÌSM"
    - ss03:
        name: Capital Q (short)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "ACQUIRED TASTE"
    - ss04:
        name: lowercase a (schoolbook)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "Bäląclāvȃ"
    - ss05:
        name: lowercase u (schoolbook)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "Tûmūltűoųs"
    - ss06:
        name: lowercase y (schoolbook)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "Sÿnonŷmitỳ"
    - ss07:
        name: lowercase te (schoolbook)
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "аттестованность"
    - ss10:
        name: Circled Numbers
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "34 815 96270"
    - ss11:
        name: Circled Numbers Negative
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "6284 97 3145"
    - onum+pnum:
        name: Proportional Oldstyle Figures
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "1234567890"
    - onum+tnum:
        name: Tabular Oldstyle  Figures
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - tnum+lnum:
        name: Tabular Lining Figures
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - frac:
        name: Fractions
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
-         - "12345/67890"
+         - "56789/12340"
    - sups:
        name: Superscript
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - numr:
        name: Numerators
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - dnom:
        name: Denominators
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - sinf:
        name: Scientific Inferiors
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "0123456789"
    - zero:
        name: Slashed Zero
-       fontStyle: FC Crimp 150 X Condensed Extra Bold
+       fontStyle: FC Crimp 230 Condensed Medium
        examples:
          - "€1.000.000,00"
 

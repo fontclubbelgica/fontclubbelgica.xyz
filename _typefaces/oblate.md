@@ -2,7 +2,7 @@
 layout: font
 title: FC Oblate
 
-draft: false
+draft: true
 
 seo_description: |
     FC Oblate is a versitale sans serif with tons of personality in all weights and widths, perfect for branding given it's multilingual range with Latin, Cyrillic, Greek and Vietnamese scripts.
@@ -12,7 +12,7 @@ information: |
     What started as a sans serif companion to FC Nib has turned into a highly multifunctional sans serif that just like it's companion is both highly usable and expressive.
 
 designer: Dries Wiewauters
-date: 2026-11-27
+date: 2026-12-07
 
 specimen: 25-04_FC-Oblate_Type-Specimen.pdf
 
