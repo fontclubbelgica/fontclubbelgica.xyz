@@ -967,6 +967,40 @@ section.testers {
     gap: 5px;
 }
 
+@media(max-width: 600px) {
+    .tester {
+        position: relative;
+    }
+    .tester .controls {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 10;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        row-gap: 10px;
+
+        > div {
+            flex: none;
+        }
+        .select-size {
+            flex: 1 1 100%;
+            top: 0;
+        }
+        .select-feature, .select-fontVariation {
+            position: static;
+        }
+        .select-feature form, .select-fontVariation form {
+            left: var(--padding);
+            right: var(--padding);
+            width: auto;
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+    }
+}
+
 // DETAILS
 section.details {
     padding: 30px var(--padding);
