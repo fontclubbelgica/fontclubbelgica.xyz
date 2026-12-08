@@ -39,7 +39,7 @@ languageSupport:
     Cyrillic: Abaza, Belarusian, Bosnian (Cyrillic), Bulgarian, Crimean Turkish, Cyrillic, Erzya, Gagauz (Cyrillic), Karachay-Balkar, Komi, Komi-Permyak, Kumyk, Macedonian, Moksha, Nogai, Romanian (Cyrillic), Russian, Rusyn, Serbian, Udmurt, Ukranian, Western Mari
     Greek: Ελληνικά (Greek)
 
-css: Bol-style.css
+css: bol-style.css
 
 splash: bol-splash.svg
 
