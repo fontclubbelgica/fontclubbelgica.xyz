@@ -59,10 +59,64 @@ document.addEventListener('DOMContentLoaded', function() {
 		}
 	}
 
+	// "Generate instance" link: opens the instance portal with the current style and axis values
+	function update_instance_link(tester) {
+		const link = tester ? tester.querySelector('.fontVariation-generate') : null
+		if ( !link ) return
+		const params = new URLSearchParams()
+		const styleSelect = tester.querySelector('.select-font select')
+		if ( styleSelect ) params.set('style', styleSelect.value)
+		tester.querySelectorAll('.select-fontVariation-form input[data-font-variation-tag]').forEach((slider) => {
+			params.set(slider.dataset.fontVariationTag, String(Math.round(Number(slider.value) * 1000) / 1000))
+		})
+		link.href = link.dataset.instanceBase + '?' + params.toString()
+	}
 
 	control_select_font.forEach((element)=> {
 		element.addEventListener("change", (event) => {
 			apply_control_select_font(element)
+			sync_instances(element.closest('.tester'))   // <- nieuw
+			update_instance_link(element.closest('.tester'))
+		})
+		apply_control_select_font(element)
+	})
+
+	// when the font changes: rebuild the instance list for that font and
+	// pick the matching instance (same name, otherwise same relative position)
+	function sync_instances(tester) {
+		if ( !tester ) return   // the glyphs-sheet select is not inside a .tester
+		const instanceSelect = tester.querySelector('.select-fontInstances select')
+		if ( !instanceSelect ) return
+
+		const style = tester.querySelector('.select-font select').value
+		const names = Object.keys(font_instances_by_style[style] || {})
+
+		const oldNames = Array.from(instanceSelect.options)
+			.filter(o => !o.classList.contains('fontInstance-custom-value'))
+			.map(o => o.value)
+		const oldName = instanceSelect.value
+		const oldIndex = oldNames.indexOf(oldName)   // -1 = "-" (custom)
+
+		instanceSelect.length = 1   // keep only the "-" option
+		names.forEach(name => instanceSelect.add(new Option(name, name)))
+
+		// custom (sliders moved by hand): leave the sliders alone
+		if ( oldIndex === -1 || !names.length ) { instanceSelect.value = '-'; return }
+
+		let target = names.indexOf(oldName)
+		if ( target === -1 ) {
+			target = oldNames.length > 1
+				? Math.round(oldIndex / (oldNames.length - 1) * (names.length - 1))
+				: 0
+		}
+		instanceSelect.selectedIndex = target + 1   // +1 because of the "-" option
+		instanceSelect.dispatchEvent(new Event('change', { bubbles: true }))
+	}
+
+	control_select_font.forEach((element)=> {
+		element.addEventListener("change", (event) => {
+			apply_control_select_font(element)
+			update_instance_link(element.closest('.tester'))
 		})
 		apply_control_select_font(element)
 	})
@@ -70,7 +124,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	const control_select_fontColorPalettes = document.querySelectorAll('.select-fontColorPalettes select')
 
 	function apply_control_select_fontColorPalettes(element) {
-		preview = element.parentElement.parentElement.nextElementSibling;
+		preview = element.parentElement.parentElement.nextElementSibling
 		preview.style.fontPalette = "--" + element.value
 	}
 
@@ -81,7 +135,34 @@ document.addEventListener('DOMContentLoaded', function() {
 		apply_control_select_fontColorPalettes(element)
 	})
 
-	const control_select_feature = document.querySelectorAll('.select-feature form');
+	const control_select_fontInstances = document.querySelectorAll('.select-fontInstances select')
+
+	function apply_control_select_fontInstances(element) {
+		fontVariationForm = element.parentElement.parentElement.getElementsByClassName("select-fontVariation-form")[0]
+		const tester = element.closest('.tester')
+		const style = tester.querySelector('.select-font select').value
+		instanceLocation = (font_instances_by_style[style] || {})[element.value]
+		if ( !instanceLocation ) return   // de "-" optie heeft geen locatie
+		for ( tag in instanceLocation ) {
+			value = instanceLocation[tag]
+			sliders = fontVariationForm.querySelectorAll("[data-font-variation-tag='" + tag + "']")
+			if ( sliders.length ) {
+				slider = sliders[0]
+				slider.value = value
+			}
+		}
+		apply_control_select_fontVariation(fontVariationForm, updateInstances=false)
+	}
+
+	control_select_fontInstances.forEach((element)=> {
+		element.addEventListener("change", (event) => {
+			apply_control_select_fontInstances(element)
+		})
+		// dont apply instances while loading
+		// apply_control_select_fontInstances(element)
+	})
+
+	const control_select_feature = document.querySelectorAll('.select-feature form')
 
 	function apply_control_select_feature(element) {
 		const inputs = element.querySelectorAll('input')
@@ -103,25 +184,34 @@ document.addEventListener('DOMContentLoaded', function() {
 		apply_control_select_feature(element)
 	})
 
-	const control_select_fontVariation = document.querySelectorAll('.select-fontVariation form');
+	const control_select_fontVariation = document.querySelectorAll('.select-fontVariation form')
 
-	function apply_control_select_fontVariation(element) {
+	function apply_control_select_fontVariation(element, updateInstances=true) {
 		const inputs = element.querySelectorAll('input')
 		const fontVariationSettings = []
 		for (var index = 0; index < inputs.length; index++) {
 			input = inputs[index]
-
 			fontVariationSettings.push("'" + input.dataset.fontVariationTag + "' " + input.value )
 		}
+
 		preview = element.parentElement.parentElement.nextElementSibling;
 		preview.style.fontVariationSettings = fontVariationSettings.join()
-	};
+		update_instance_link(element.closest('.tester'))
+
+		if (updateInstances) {
+			customInstances = element.parentElement.parentElement.getElementsByClassName("fontInstance-custom-value")
+			for (var index = 0; index < customInstances.length; index++) {
+				customInstance = customInstances[index]
+				customInstance.selected = true
+			}
+		}
+	}
 
 	control_select_fontVariation.forEach((element)=> {
 		element.addEventListener("input", (event) => {
 			apply_control_select_fontVariation(element)
 		})
-		apply_control_select_fontVariation(element)
+		apply_control_select_fontVariation(element, updateInstances=false)
 	})
 
 	const control_select_size = document.querySelectorAll('.select-size input')
@@ -145,7 +235,7 @@ document.addEventListener('DOMContentLoaded', function() {
 			preview.className = "t-xsmall preview";
 		}
 		preview.style.fontSize = element.value + 'px'
-	};
+	}
 
 	control_select_size.forEach((element) => {
 		element.addEventListener("input", (event) => {
@@ -304,3 +394,54 @@ document.addEventListener('DOMContentLoaded', function() {
    	})
 })
 
+
+
+// Matomo: record the clicks and tester use that lead to a sale.
+// Shows up in Matomo under Behaviour > Events, and can be turned into Goals.
+;(function() {
+	function track(category, action, name) {
+		window._paq = window._paq || []
+		window._paq.push(['trackEvent', category, action, name])
+	}
+	// Typeface name of the current page, e.g. "FC Bol" ("Home" outside typeface pages)
+	function pageName() {
+		return document.title.split(' | ')[0]
+	}
+
+	document.addEventListener('click', (event) => {
+		const link = event.target.closest('a[href]')
+		if (!link) return
+		const href = link.href
+		const where = link.closest('header') ? 'Header' : (link.closest('.buy') ? 'Get it' : 'Page')
+
+		if (/shop\.fontclubbelgica\.com\/trials/.test(href)) {
+			track('Typeface', 'Get trials', pageName())
+		} else if (/shop\.fontclubbelgica\.com\/instance/.test(href)) {
+			track('Typeface', 'Instance generator', pageName())
+		} else if (/shop\.fontclubbelgica\.com\/?(#|$)/.test(href)) {
+			track('Typeface', 'Buy click', pageName() + ' (' + where + ')')
+		} else if (/future-fonts\.com/.test(href)) {
+			track('Typeface', 'Buy click Future Fonts', pageName() + ' (' + where + ')')
+		} else if (/\.pdf($|\?)/i.test(href)) {
+			track('Typeface', 'Specimen download', pageName())
+		}
+	})
+
+	// Once per page: someone typed in a tester, or moved a variable-font slider
+	const used = {}
+	function trackOnce(action) {
+		if (used[action]) return
+		used[action] = true
+		track('Typeface', action, pageName())
+	}
+	document.addEventListener('input', (event) => {
+		if (!event.target.closest || !event.target.closest('.tester')) return
+		if (event.target.matches('[contenteditable]')) trackOnce('Tester typed')
+		else if (event.target.matches('input[type=range][data-font-variation-tag]')) trackOnce('Variable axes moved')
+		else if (event.target.closest('.select-size')) trackOnce('Tester size changed')
+	})
+	document.addEventListener('change', (event) => {
+		if (!event.target.closest || !event.target.closest('.tester')) return
+		if (event.target.matches('select, input[type=checkbox]')) trackOnce('Tester style or feature changed')
+	})
+})()

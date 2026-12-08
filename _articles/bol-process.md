@@ -1,6 +1,6 @@
 ---
 layout: article
-date: 2026-10-13
+date: 2026-11-06
 type: article
 tags:
   - custom fonts
@@ -8,7 +8,7 @@ tags:
 featuredImage: FCB_Article_Splash_Bol.svg
 thumbnailImage: FCB_ANR_Bol.svg
 
-draft: true
+draft: false
 
 seo_description: |
     Discover why custom fonts matter—how bespoke type elevates branding, cuts licensing costs, and helps your brand stand out with lasting visual impact.
