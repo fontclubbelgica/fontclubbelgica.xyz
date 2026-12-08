@@ -1,0 +1,13 @@
+{%- comment -%}
+Tester texts of one typeface, as a JSON array (one string per tester, in page order).
+Used by the stub files in /assets/testers/ (one per typeface, named after the typeface page: bol.json for /typefaces/bol/).
+That folder is blocked in robots.txt, so search engines don't index the sample texts.
+{%- endcomment -%}
+{%- assign slug = page.name | remove: ".json" -%}
+{%- assign typeface_url = "/typefaces/" | append: slug | append: "/" -%}
+{%- assign typeface = site.typefaces | where: "url", typeface_url | first -%}
+{%- if typeface and typeface.testers -%}
+{{ typeface.testers | map: "text" | jsonify }}
+{%- else -%}
+[]
+{%- endif -%}

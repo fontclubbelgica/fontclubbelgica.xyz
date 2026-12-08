@@ -4,5 +4,7 @@ sitemap: false
 ---
 User-agent: *
 Allow: /
+# Sample texts of the font testers (loaded by JavaScript, not page content)
+Disallow: /assets/testers/
 
 Sitemap: {{ "/sitemap.xml" | absolute_url }}

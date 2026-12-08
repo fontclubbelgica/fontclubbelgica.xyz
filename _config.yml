@@ -75,3 +75,11 @@ sass:
 #   - vendor/cache/
 #   - vendor/gems/
 #   - vendor/ruby/
+
+# Tester texts are loaded by JavaScript from /assets/testers/ (blocked in robots.txt)
+defaults:
+  - scope:
+      path: "assets/testers"
+    values:
+      layout: tester-texts
+      sitemap: false

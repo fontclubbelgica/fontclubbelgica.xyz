@@ -396,6 +396,28 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
 
+// Tester texts: the HTML only holds the first words of each tester, the full texts come from
+// /assets/testers/<typeface>.json. That folder is blocked in robots.txt, so search engines
+// index the page's own copy instead of the sample texts.
+;(function() {
+	const section = document.querySelector('section.testers[data-tester-texts]')
+	if (!section) return
+	const previews = [...section.querySelectorAll('.tester .preview p[contenteditable]')]
+	// Don't overwrite a tester someone already typed in
+	previews.forEach((p) => p.addEventListener('input', () => { p.dataset.edited = 'true' }, { once: true }))
+
+	fetch(section.dataset.testerTexts)
+		.then((response) => response.ok ? response.json() : [])
+		.then((texts) => {
+			previews.forEach((p, i) => {
+				if (typeof texts[i] === 'string' && !p.dataset.edited) p.textContent = texts[i]
+			})
+		})
+		.catch(() => {}) // keep the short texts from the HTML
+})()
+
+
+
 // Matomo: record the clicks and tester use that lead to a sale.
 // Shows up in Matomo under Behaviour > Events, and can be turned into Goals.
 ;(function() {
