@@ -469,11 +469,11 @@ about:
 
         The project began in 2014, when [Dries Wiewauters](https://drieswiewauters.eu/) designed a cloud-inspired letter A for a friend’s birth announcement. Years later in 2018, the emergence of variable fonts sparked a new idea: what if the individual elements of a letter could change shape, move and disperse in response to interaction?
 
-        Using [Python](https://www.python.org/doc/essays/blurb/), *FC Bol* reverses the conventional variable font workflow. Rather than drawing multiple master styles, a single source becomes the foundation for a system that generates variations. Six axes control the shape, size, width, slant and dispersion of the elements, transforming *1,167 glyphs* across *1,296 masters*.
+        Using [Python](https://www.python.org/doc/essays/blurb/), *FC Bol* reverses the conventional variable font workflow. Rather than drawing multiple master styles, a single source becomes the foundation for a system that generates variations. Six axes control the shape, size, width, slant and dispersion of the elements, transforming *1,170 glyphs* across *144 masters*.
 
         The result is a typeface that can move from legibility to visual chaos when needed. Elements can stretch into glitchy textures, slant like trees fighting a storm, or shrink and scatter until letters appear to evaporate.
 
-        More than a collection of styles, *FC Bol* is a generative instrument for web and motion graphics. You push some sliders and explore the possibilities. In line with this idea of experimentation we decided to heavily discount the lower tiers of this font ranging from *25%* to *80%!
+        More than a collection of styles, *FC Bol* is a generative instrument for web and motion graphics. You push some sliders and explore the possibilities. In line with this idea of experimentation we decided to heavily discount the lower tiers of this font ranging from *25%* to *80%*!
 
 research: |
 
