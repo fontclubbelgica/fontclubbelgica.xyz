@@ -132,7 +132,9 @@ const font_instances_by_style = {
 {% endif %}
 
 {% if page.testers %}
-<section class="testers">
+{%- comment -%} The full tester texts are loaded by main.js from /assets/testers/<typeface>.json (blocked in robots.txt, so search engines only see the first words) {%- endcomment -%}
+{% assign tester_slug = page.url | split: "/" | last %}
+<section class="testers" data-tester-texts="{{ site.baseurl }}/assets/testers/{{ tester_slug }}.json">
 {% for tester in page.testers %}
     <div class="tester" id="tester-{{ forloop.index }}">
         <div class="controls">
@@ -229,7 +231,7 @@ const font_instances_by_style = {
             </div>
         </div>
         <div class="preview">
-            <p contenteditable="true" spellcheck="false">{{ tester.text }}</p>
+            <p contenteditable="true" spellcheck="false"{% if tester.lang %} lang="{{ tester.lang }}"{% endif %}>{{ tester.text | truncatewords: 12, "" }}</p>
         </div>
     </div>
 {% endfor %}
