@@ -1914,14 +1914,21 @@ body.index {
   .preview-font-home {
     break-inside: avoid;
     a {
-
       display: block;
       border-radius: 22px;
       overflow: hidden;
+      transition: border-radius 0.75s ease;
+      &:hover {
+        border-radius: 60px;
+        img {
+          transform: scale(1.03);
+        }
+      }
     }
   }
   img {
     will-change: transform;
+    transition: transform 0.50s ease-out;
   }
 }
 @media(max-width: 1500px) {
@@ -1949,7 +1956,19 @@ section.articles {
       display: block;
       border-radius: 22px;
       overflow: hidden;
+      transition: border-radius 0.25s ease;
+      &:hover {
+        border-radius: 60px;
+        img {
+          transform: scale(1.03);
+        }        
+      }
+
     }
+  }
+  img {
+    will-change: transform;
+    transition: transform 0.50s ease-out;
   }
   .article-info {
     display: flex;
