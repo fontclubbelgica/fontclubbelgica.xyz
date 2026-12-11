@@ -1922,12 +1922,8 @@ body.index {
       display: block;
       border-radius: 22px;
       overflow: hidden;
-      transition: border-radius 0.75s ease;
-      &:hover {
-        border-radius: 60px;
-        img {
-          transform: scale(1.03);
-        }
+      &:hover img {
+        transform: scale(1.03);
       }
     }
   }
@@ -1949,25 +1945,21 @@ body.index {
 
 // Articles
 section.articles {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
-  column-gap: 40px;
+  display: block;
+  column-count: 3;
+  gap: 40px;
   padding: 60px calc(var(--bigpadding) + var(--padding)) 0;
   .preview-article {
+    break-inside: avoid;
     padding-bottom: 40px;
     figure {
       margin-bottom: 20px;
       display: block;
       border-radius: 22px;
       overflow: hidden;
-      transition: border-radius 0.75s ease;
-      &:hover {
-        border-radius: 60px;
-        img {
-          transform: scale(1.03);
-        }
+      &:hover img {
+        transform: scale(1.03);
       }
-
     }
   }
   img {
@@ -1990,12 +1982,12 @@ section.articles {
 }
 @media(max-width: 1500px) {
   section.articles {
-    grid-template-columns: 1fr 1fr;
+    column-count: 2;
   }
 }
 @media(max-width: 600px) {
   section.articles {
-    grid-template-columns: 1fr;
+    column-count: 1;
   }
 }
 
