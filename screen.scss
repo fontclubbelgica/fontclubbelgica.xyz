@@ -218,15 +218,36 @@ header {
                 margin-top: 20px;
             }
             &.open {
+                position: relative;
                 padding-bottom: 0 !important;
+
+                h1, h2 {
+                    position: relative;
+                    z-index: 2;
+                }
+                &::before {
+                    content: "";
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    right: 0;
+                    height: 40px;
+                    z-index: 1;
+                    pointer-events: none;
+                    border-radius: 20px 20px 0 0;
+                    -webkit-backdrop-filter: blur(2px);
+                    backdrop-filter: blur(2px);
+                    -webkit-mask-image: linear-gradient(to bottom, black 40%, transparent);
+                    mask-image: linear-gradient(to bottom, black 40%, transparent);
+                }
             }
 
             ul {
-                max-height: calc(100vh - var(--padding) * 2 - 40px);
-                max-height: calc(100dvh - var(--padding) * 2 - 40px);
-                border-radius: 0 0 20px 20px;
-                -webkit-mask-image: linear-gradient(to bottom, transparent, black 24px);
-                mask-image: linear-gradient(to bottom, transparent, black 24px);
+                max-height: calc(100vh - var(--padding) * 2 - 3px);
+                max-height: calc(100dvh - var(--padding) * 2 - 3px);
+                border-radius: 20px;
+                -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,0.05), rgba(0,0,0,0.12) 34px, black 64px);
+                mask-image: linear-gradient(to bottom, rgba(0,0,0,0.05), rgba(0,0,0,0.12) 34px, black 64px);
                 overflow-x: hidden;
                 overflow-y: auto;
                 overscroll-behavior: contain;
@@ -234,13 +255,11 @@ header {
                 &::-webkit-scrollbar {
                     display: none;
                 }
-                margin-left: -20px;
-                margin-right: -20px;
-                padding: 0 20px;
+                margin: -32px -20px 0;
+                padding: 37px 20px 0;
                 @media(max-width: 600px) {
-                    margin-left: -15px;
-                    margin-right: -15px;
-                    padding: 0 15px;
+                    margin: -26px -15px 0;
+                    padding: 31px 15px 0;
                 }
             }
         }
