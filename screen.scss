@@ -217,6 +217,32 @@ header {
             li:first-child {
                 margin-top: 20px;
             }
+            &.open {
+                padding-bottom: 0 !important;
+            }
+
+            ul {
+                max-height: calc(100vh - var(--padding) * 2 - 40px);
+                max-height: calc(100dvh - var(--padding) * 2 - 40px);
+                border-radius: 0 0 20px 20px;
+                -webkit-mask-image: linear-gradient(to bottom, transparent, black 24px);
+                mask-image: linear-gradient(to bottom, transparent, black 24px);
+                overflow-x: hidden;
+                overflow-y: auto;
+                overscroll-behavior: contain;
+                scrollbar-width: none;
+                &::-webkit-scrollbar {
+                    display: none;
+                }
+                margin-left: -20px;
+                margin-right: -20px;
+                padding: 0 20px;
+                @media(max-width: 600px) {
+                    margin-left: -15px;
+                    margin-right: -15px;
+                    padding: 0 15px;
+                }
+            }
         }
         &.cart, &.font-menu, &.main-menu {
             background-color: white;
@@ -1002,6 +1028,28 @@ section.testers {
             width: auto;
             max-height: 60vh;
             overflow-y: auto;
+        }
+    }
+}
+
+@media(max-width: 600px) and (orientation: portrait) {
+    .tester .controls > div:nth-child(n+3),
+    .tester .controls > .select-size {
+        display: none;
+    }
+}
+
+@media(max-height: 500px) and (orientation: landscape) {
+    .tester .controls {
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        row-gap: 10px;
+
+        > div {
+            flex: none;
+        }
+        .select-size {
+            flex: 1 1 150px;
         }
     }
 }
