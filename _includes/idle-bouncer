@@ -13,7 +13,6 @@
 {% assign svg_folder = f.path | split: "_typefaces/" | last | split: "/" | first | downcase %}
 {% unless f.name contains exclude_word %}{% if published_names contains svg_folder %}{% assign library_svgs = library_svgs | push: f %}{% endif %}{% endunless %}
 {% endfor %}
-<!-- idle-bouncer: {{ library_svgs.size | default: 0 }} SVGs used | _Library_ SVGs before filtering: {{ all_library.size | default: 0 }} | typeface docs: {{ typeface_collection.docs.size | default: 0 }} | published typefaces: {{ published_names | join: ", " }} | docs seen: {% for doc in typeface_collection.docs %}[{{ doc.path }} draft={{ doc.draft }}] {% endfor %}| names containing "{{ exclude_word }}" are skipped -->
 {% if library_svgs.size > 0 %}
 <style>
   #idle-bouncer {

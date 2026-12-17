@@ -97,7 +97,7 @@ seo_image: FCB_SEO_FAQ.jpg
   * #### Bespoke Fonts:
 
     The perfect font doesn’t always exist, and sometimes, the ideal solution can’t be found off-the-shelf.
-    There are numerous reasons to consider a custom font—explore them here. If you believe this path aligns
+    There are numerous reasons to consider a custom font—[explore them here](/articles/why-custom-fonts/). If you believe this path aligns
     with your brand’s vision, feel free to reach out to us for further details.
     {% include mail a="typefaces" %}
 
