@@ -12,7 +12,7 @@ thumbnailImage: FCB_ANR_Lead.svg
 draft: false
 
 seo_description: |
-    FC Lead Light, glass and lead, letters based on convex shapes and whole undivided whitespaces. Convert all limitations of cutting glass into a letter shapes. FC Lead is using the constraints of merging pieces of glass together with lead into one solid drawing. Counterparts are created with  light without any unnecessary cuts. Resulting in unconventional letters.
+    FC Lead explores the relationship between glass, lead and light, transforming the constraints of stained glass construction into unconventional letterforms built around convex shapes and uninterrupted negative spaces.
 seo_image: FCB_SEO_lead.jpg
 
 ---
