@@ -11,8 +11,8 @@ thumbnailImage: FCB_ANR_Bol.svg
 draft: false
 
 seo_description: |
-    Discover why custom fonts matter—how bespoke type elevates branding, cuts licensing costs, and helps your brand stand out with lasting visual impact.
-seo_image: FCB_SEO_Custom-Fonts.jpg
+    How far can typography go? Explore the creative and technical process behind FC Bol, an experimental variable font that transforms letters through motion, distortion and generative design.
+seo_image: FCB_SEO_Bol.jpg
 
 ---
 

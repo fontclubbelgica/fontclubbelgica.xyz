@@ -1,6 +1,6 @@
 ---
 layout: article
-date: 2025-02-20
+date: 2025-06-20
 type: research
 tags:
     - FC Gorp
@@ -10,7 +10,12 @@ thumbnailImage: FCB_ANR_Crimp.svg
 font_match:
 - FC Crimp
 
-draft: true
+draft: false
+
+seo_description: |
+    Discover FC Crimp, a variable-width monospaced typeface inspired by W.A. Dwiggins. Explore its innovative approach to typography, flexible character widths and precision-driven design. 
+seo_image: FCB_SEO_Crimp.jpg
+
 ---
 
 

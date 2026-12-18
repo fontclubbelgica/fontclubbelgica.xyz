@@ -12,7 +12,7 @@ thumbnailImage: FCB_ANR_Filter.svg
 draft: false
 
 seo_description: |
-    Discover why custom fonts matter—how bespoke type elevates branding, cuts licensing costs, and helps your brand stand out with lasting visual impact.
+    What happens when letters are built from skeletons? Explore the experimental design process behind FC Filter, a variable typeface combining calligraphy, CNC engraving and creative code.
 seo_image: FCB_SEO_Filter.jpg
 
 ---
