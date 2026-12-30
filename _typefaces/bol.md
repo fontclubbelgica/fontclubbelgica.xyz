@@ -36,7 +36,7 @@ technicalSupport:
 
 languageSupport:
     Latin: Acheron, Achinese, Acholi, Achuar-Shiwiar, Afar, Afrikaans, Aguaruna, Alekano, Aleut, Alonquin, Amahuaca, Amarakaeri, Amis, Anaang, Andaandi, Dongolawi, Anuta, Ao Naga, Apinayé, Aragonese, Arbëreshë Albanian, Arvanitika Albanian, Asháninka, Ashéninka Perené, Asu (Tanzania), Atayal, Balinese, Banjar, Bari, Basque, Batak Dairi, Batak Karo, Batak Mandailing, Batak Simalungun, Batak Toba, Bemba (Zambia), Bena (Tanzania), Bikol, Bini, Bislama, Borana-Arsi-Guji Oromo, Bosnian, Breton, Buginese, Candoshi-Shapra, Caquinte, Caribbean Hindustani, Cashibo-Cacataibo, Cashinahua, Catalan, Cebuano, Central Aymara, Central Kurdish, Chachi, Chamorro, Chavacano, Chiga, Chiltepec Chinantec, Chokwe, Chuukese, Cimbrian, Cofán, Congo Swahili, Cook Islands Māori, Cornish, Corsican, Creek, Crimean Tatar, Croatian, Czech, Danish, Dehu, Dimli, Dutch, Eastern Arrernte, Eastern Oromo, Efik, Embu, English, Ese Ejja, Faroese, Fijian, Filipino, Finnish, French, Friulian, Gagauz, Galician, Ganda, Garifuna, Ga’anda, German, Gheg Albanian, Gilbertese, Gooniyandi, Gourmanchéma, Guadeloupean Creole French, Gusii, Haitian, Hani, Hawaiian, Hiligaynon, Ho-Chunk, Hopi, Huastec, Hungarian, Hän, Icelandic, Iloko, Inari Sami, Indonesian, Irish, Istro Romanian, Italian, Ixcatlán Mazatec, Jamaican Creole English, Japanese, Javanese, Jola-Fonyi, K'iche', Kabuverdianu, Kaingang, Kala Lagaw Ya, Kalaallisut, Kalenjin, Kamba (Kenya), Kaonde, Karelian, Kashubian, Kekchí, Kenzi, Mattokki, Khasi, Kikuyu, Kimbundu, Kinyarwanda, Kirmanjki, Kituba (DRC), Kongo, Konzo, Kuanyama, Kven Finnish, Kölsch, Ladin, Ladino, Latgalian, Ligurian, Lithuanian, Lombard, Low German, Lower Sorbian, Luba-Lulua, Lule Sami, Luo (Kenya and Tanzania), Luxembourgish, Macedo-Romanian, Makhuwa, Makhuwa-Meetto, Makonde, Makwe, Malagasy, Malaysian, Maltese, Mandinka, Mandjak, Mankanya, Manx, Maore Comorian, Maori, Mapudungun, Matsés, Mauritian Creole, Meriam Mir, Meru, Minangkabau, Mirandese, Mohawk, Montenegrin, Munsee, Murrinh-Patha, Mwani, Mískito, Naga Pidgin, Ndonga, Neapolitan, Ngazidja Comorian, Niuean, Nobiin, Nomatsiguenga, North Marquesan, North Ndebele, Northern Kurdish, Northern Qiandong Miao, Northern Sami, Northern Uzbek, Northwestern Ojibwa, Norwegian, Nyanja, Nyankole, Occitan, Ojitlán Chinantec, Orma, Oroqen, Palauan, Paluan, Pampanga, Papantla Totonac, Papiamento, Pedi, Picard, Pichis Ashéninka, Piemontese, Pijin, Pintupi-Luritja, Pipil, Pohnpeian, Polish, Portuguese, Potawatomi, Purepecha, Páez, Quechua, Romanian, Romansh, Rotokas, Rundi, Rwa, Samburu, Samoan, Sango, Sangu (Tanzania), Saramaccan, Sardinian, Scots, Scottish Gaelic, Sena, Serbian, Seri, Seselwa Creole French, Shambala, Shawnee, Shipibo-Conibo, Shona, Shuar, Sicilian, Silesian, Slovak, Slovenian, Soga, Somali, Soninke, South Marquesan, South Ndebele, Southern Aymara, Southern Qiandong Miao, Southern Sami, Southern Sotho, Spanish, Sranan Tongo, Standard Estonian, Standard Latvian, Standard Malay, Sundanese, Swahili, Swati, Swedish, Swiss German, Tagalog, Tahitian, Taita, Tedim Chin, Tetum, Tetun Dili, Tiv, Toba, Tojolabal, Tok Pisin, Tokelau, Tonga (Tonga Islands), Tonga (Zambia), Tosk Albanian, Tsonga, Tswana, Tumbuka, Turkish, Turkmen, Tzeltal, Tzotzil, Uab Meto, Umbundu, Ume Sami, Upper Guinea Crioulo, Upper Sorbian, Venetian, Veps, Vietnamese, Võro, Wallisian, Walloon, Walser, Wangaaybuwan-Ngiyambaa, Waorani, Waray (Philippines), Warlpiri, Wayuu, Welsh, West Central Oromo, Western Abnaki, Western Frisian, Wik-Mungkan, Wiradjuri, Wolof, Xavánte, Xhosa, Yanesha', Yao, Yapese, Yindjibarndi, Yucateco, Zulu, Záparo
-    Cyrillic: Abaza, Belarusian, Bosnian (Cyrillic), Bulgarian, Crimean Turkish, Cyrillic, Erzya, Gagauz (Cyrillic), Karachay-Balkar, Komi, Komi-Permyak, Kumyk, Macedonian, Moksha, Nogai, Romanian (Cyrillic), Russian, Rusyn, Serbian, Udmurt, Ukranian, Western Mari
+    Cyrillic: Abaza, Belarusian, Bosnian (Cyrillic), Bulgarian, Crimean Turkish, Cyrillic, Erzya, Gagauz (Cyrillic), Karachay-Balkar, Komi, Komi-Permyak, Kumyk, Macedonian, Moksha, Nogai, Romanian (Cyrillic), Russian, Rusyn, Serbian, Udmurt, Ukrainian, Western Mari
     Greek: Ελληνικά (Greek)
 
 css: bol-style.css
@@ -473,7 +473,7 @@ about:
 
         The result is a typeface that can move from legibility to visual chaos when needed. Elements can stretch into glitchy textures, slant like trees fighting a storm, or shrink and scatter until letters appear to evaporate.
 
-        More than a collection of styles, *FC Bol* is a generative instrument for web and motion graphics. You push some sliders and explore the possibilities. In line with this idea of experimentation we decided to heavily discount the lower tiers of this font ranging from *25%* to *80%*!
+        More than a collection of styles, *FC Bol* is a generative instrument for web and motion graphics. You push some sliders and explore the possibilities. In line with this idea of experimentation we decided to heavily discount the lower tiers of this font ranging from *20%* to *80%*!
 
 research: |
 
@@ -574,7 +574,7 @@ research: |
 
     Remarkably, the entire design process is contained within just two *UFO* files: one holding the glyphs, the other defining the animation of the elements. Behind this apparently compact arrangement lies a considerable computational landscape.
 
-    The typeface contains *1,167 glyphs*, including support for *Greek*, *Cyrillic* and *Vietnamese*. The system generates *1,296 masters*, each representing a particular combination of *six axes of variation*.
+    The typeface contains *1,167 glyphs*, including support for *Greek*, *Cyrillic* and *Vietnamese*. The system generates *144 masters*, each representing a particular combination of *six axes of variation*.
 
       </div>
     </div>
@@ -592,8 +592,6 @@ research: |
     ## Mesh, Cross, Fence, Diamond, Star, Square, Circle & Sails
 
     *Eight interpolatable layers* control the form of the element, moving from glitchy to geometric. *Three masters* govern its *horizontal size*, from nonexistent to 100% and 200%. Another three do the same *vertically*. Three more control the *width* of the font, from *radically compressed* through *condensed* to *expanded*. Three control the *slant*, from *−45 degrees* through *upright* to *+45 degrees*. Finally, two masters define the transition from *structured* to *chaotic*, almost *evaporated*.
-
-    The calculation is straightforward: *8 × 3 × 3 × 3 × 3 × 2 = 1,296 masters*.
 
     Yet the number is not simply a measure of technical complexity. It describes the scale of the space that the typeface is able to explore. Each axis introduces a different kind of movement; together, they allow these movements to combine into forms that cannot easily be predicted in advance, hence the idea that this is more of a type synthesizer than a font in the classic sense.
 
@@ -657,8 +655,6 @@ research: |
     The axis allows movement from a backward slant of *−45 degrees*, through *upright*, to a forward slant of *+45 degrees*. For a more conventional application, one might stay within the familiar range of *9* to *12* degrees. An avant-garde treatment might push towards *15* degrees. But *FC Bol* makes it possible to venture much further, into angles that are less about typographic convention than about the sensation of movement itself.
 
     *There is another distinction.* A conventional slant generally translates the letterforms linearly. In *FC Bol*, the effect is exponential: the further an element sits from the baseline, the more strongly it is affected. The result recalls the clouds that inspired the original *A*, as if the elements were being caught by a gust of wind and carried into an oblique space.
-
-    Even the direction of that movement contains a surprise. Below the baseline, the elements are blown in the opposite direction. Given the short descenders of many glyphs, this behaviour can remain almost hidden. It is an Easter egg within the system, a detail that may not be noticed immediately but gives the typeface a quality beyond what one might expect from a mathematical transformation.
 
     A cool detail is that under the baseline they get blown into the opposite direction. Given the short descenders this becomes almost an Easter Egg, but these are the details that you don’t notice at first but that give the font emotion beyond the expected code manipulation.
 

@@ -113,7 +113,7 @@ In *FC Bol*, the experiment extends beyond the position of the elements. Their s
 
 Remarkably, the entire design process is contained within just two *UFO* files: one holding the glyphs, the other defining the animation of the elements. Behind this apparently compact arrangement lies a considerable computational landscape.
 
-The typeface contains *1,167 glyphs*, including support for *Greek*, *Cyrillic* and *Vietnamese*. The system generates *1,296 masters*, each representing a particular combination of *six axes of variation*.
+The typeface contains *1,167 glyphs*, including support for *Greek*, *Cyrillic* and *Vietnamese*. The system generates *144 masters*, each representing a particular combination of *six axes of variation*.
 
   </div>
 </div>
@@ -131,8 +131,6 @@ The typeface contains *1,167 glyphs*, including support for *Greek*, *Cyrillic* 
 ## Mesh, Cross, Fence, Diamond, Star, Square, Circle & Sails
 
 *Eight interpolatable layers* control the form of the element, moving from glitchy to geometric. *Three masters* govern its *horizontal size*, from nonexistent to 100% and 200%. Another three do the same *vertically*. Three more control the *width* of the font, from *radically compressed* through *condensed* to *expanded*. Three control the *slant*, from *−45 degrees* through *upright* to *+45 degrees*. Finally, two masters define the transition from *structured* to *chaotic*, almost *evaporated*.
-
-The calculation is straightforward: *8 × 3 × 3 × 3 × 3 × 2 = 1,296 masters*.
 
 Yet the number is not simply a measure of technical complexity. It describes the scale of the space that the typeface is able to explore. Each axis introduces a different kind of movement; together, they allow these movements to combine into forms that cannot easily be predicted in advance, hence the idea that this is more of a type synthesizer than a font in the classic sense.
 
@@ -196,8 +194,6 @@ But again the intention is to move beyond the comfortable and the useful. A conv
 The axis allows movement from a backward slant of *−45 degrees*, through *upright*, to a forward slant of *+45 degrees*. For a more conventional application, one might stay within the familiar range of *9* to *12* degrees. An avant-garde treatment might push towards *15* degrees. But *FC Bol* makes it possible to venture much further, into angles that are less about typographic convention than about the sensation of movement itself.
 
 *There is another distinction.* A conventional slant generally translates the letterforms linearly. In *FC Bol*, the effect is exponential: the further an element sits from the baseline, the more strongly it is affected. The result recalls the clouds that inspired the original *A*, as if the elements were being caught by a gust of wind and carried into an oblique space.
-
-Even the direction of that movement contains a surprise. Below the baseline, the elements are blown in the opposite direction. Given the short descenders of many glyphs, this behaviour can remain almost hidden. It is an Easter egg within the system, a detail that may not be noticed immediately but gives the typeface a quality beyond what one might expect from a mathematical transformation.
 
 A cool detail is that under the baseline they get blown into the opposite direction. Given the short descenders this becomes almost an Easter Egg, but these are the details that you don’t notice at first but that give the font emotion beyond the expected code manipulation.
 

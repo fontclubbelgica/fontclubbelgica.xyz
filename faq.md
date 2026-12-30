@@ -263,7 +263,7 @@ seo_image: FCB_SEO_FAQ.jpg
 
   * #### Trial License:
 
-    A Trial license permits testing our fonts before comitting. This means you can install and experiment with the typeface in your mockups, drafts and pitchdecks. Just remember, trial fonts aren’t for final products or public use—but they’re perfect for getting a feel for the style before making a purchase.
+    A Trial license permits testing our fonts before committing. This means you can install and experiment with the typeface in your mockups, drafts and pitchdecks. Just remember, trial fonts aren’t for final products or public use—but they’re perfect for getting a feel for the style before making a purchase.
 
     [Please click here to access the complete terms of the TRIAL License EULA.](/assets/eula/Font-Club-Belgica_EULA-TRIAL-v1-0.pdf){:target="_blank"}
 
