@@ -1,0 +1,42 @@
+# Font Club Belgica
+
+> Belgian type foundry based in Ghent, founded in 2024 by Frederik Berlaen and Dries Wiewauters. It sells retail typefaces for branding, graphic, editorial and digital projects, and offers trial fonts, tailoring of library fonts and bespoke type.
+
+Font names carry the prefix "FC". Fonts are bought through the shop at https://shop.fontclubbelgica.com. Desktop fonts are delivered as OTF (individual styles) or TTF (variable fonts). Trial fonts are for evaluation during the design process, not for final or public use. For licence terms, the EULA on the website is authoritative.
+
+## Typefaces
+
+- [FC Bol](https://fontclubbelgica.com/typefaces/bol/): Variable "type synthesizer" for web and motion graphics, released 2026. Six axes control the shape, size, width, slant and dispersion of the letter elements. Latin, Greek, Cyrillic and Vietnamese. Glyphs by Dries Wiewauters, variable system by Frederik Berlaen.
+- [FC Lead](https://fontclubbelgica.com/typefaces/lead/): Variable display typeface inspired by stained glass and lead lines, 2026. Two axes, including width from condensed to regular. Also available as a color font.
+- [FC Filter](https://fontclubbelgica.com/typefaces/filter/): Skeleton-based variable typeface with control over weight, width, slant and stroke endings, keeping a constant line thickness.
+- [FC Crimp](https://fontclubbelgica.com/typefaces/crimp/): Monospaced-style family with 50% and 150% width characters, after an idea by W.A. Dwiggins. 60 styles, 2025. Latin, Greek and Cyrillic. Suited to technical, engineering, gaming and outdoor design.
+- [FC Cru](https://fontclubbelgica.com/typefaces/cru/): Geometric display sans influenced by wood type. 14 styles across 7 widths, with italics, 2023. Latin, Greek and Cyrillic.
+- [FC Pep](https://fontclubbelgica.com/typefaces/pep/): Playful display typeface built from six geometric elements taken to their extremes. 14 styles, 2019. Latin, Greek and Cyrillic.
+- [FC Nib](https://fontclubbelgica.com/typefaces/nib/): Serif workhorse combining chiseled and pointed pen forms. 12 styles in 6 weights with italics, 2019. Latin, Greek, Cyrillic and Vietnamese.
+- [FC MAD Serif](https://fontclubbelgica.com/typefaces/mad-serif/): The more elegant side of the MAD family, rooted in the Hershey vector fonts. Light, Regular, Bold and Black with italics, 2017.
+- [FC MAD Sans](https://fontclubbelgica.com/typefaces/mad-sans/): Sans exploring CAD lettering on a 45 UPM grid. Light, Regular, Bold and Black with italics, 2017.
+- [FC PDU](https://fontclubbelgica.com/typefaces/pdu/): Digitisation and exploration of the Plaque Découpée Universelle, a stencil system patented by Joseph A. David in 1876. 6 styles, 2010.
+
+## Buying, trials and licensing
+
+- [Shop](https://shop.fontclubbelgica.com): Buy font licences.
+- [Trial fonts](https://fontclubbelgica.com/faq/#trial-fonts): How to test the fonts before buying.
+- [Licensing](https://fontclubbelgica.com/faq/#licensing): What a font licence covers. Questions go to licensing@fontclubbelgica.com.
+- [EULA](https://fontclubbelgica.com/faq/#eula): End user licence agreements.
+- [Payments](https://fontclubbelgica.com/faq/#payments): Payment information.
+
+## About and contact
+
+- [About us](https://fontclubbelgica.com/faq/#about-us): The foundry.
+- [Our team](https://fontclubbelgica.com/faq/#our-team): The people behind it.
+- [Our services](https://fontclubbelgica.com/faq/#our-services): Library, tailored and bespoke fonts. Enquiries to typefaces@fontclubbelgica.com.
+- [Contact](https://fontclubbelgica.com/faq/#contact): General enquiries to info@fontclubbelgica.com.
+
+## Optional
+
+- [All typefaces](https://fontclubbelgica.com/typefaces/): Overview of styles, widths, italics and language support.
+- [Research & News](https://fontclubbelgica.com/articles/): Background on the typefaces.
+- [Legal](https://fontclubbelgica.com/faq/#legal): Company information.
+- [GDPR](https://fontclubbelgica.com/faq/#gdpr): Privacy.
+- [Instagram](https://www.instagram.com/fontclubbelgica)
+- [Mastodon](https://typo.social/@FontClubBelgica)
